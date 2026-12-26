@@ -12,3 +12,14 @@ This is a historical archive documenting the PepeClaus experiment and identity t
 - Never invent completion, release, test, CI, security, contributor, token, or ownership claims.
 
 Read README.md first, then TIMELINE.md, PROJECT-ARCHIVE.md, evidence/repository-index.md, and the relevant project history documents.
+
+
+## Final account closeout
+
+- The PepeClaus account identity is retired as the active creator identity.
+- The creator's primary identity and ongoing public work are under HuffmanMainNode: https://github.com/HuffmanMainNode
+- All eight public PepeClaus source repositories have merged repository-specific historical closeout documentation. They remain public at their original URLs; no transfer, archive, deletion, rename, or Git transport redirect is implied.
+- The original 13-entry roadmap was not fully published as planned.
+- GateSmashers is an independent current movement, not a blanket code successor: https://github.com/HuffmanMainNode/GateSmashers
+- Current destinations: https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative and https://github.com/HuffmanMainNode/GateSmashers
+- This archive records the history and limitations; it is not a token promotion or investment solicitation.

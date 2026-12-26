@@ -48,3 +48,25 @@ Before using any old repository, read its repository-level transition notice and
 A repository existing is not proof of a finished product. A release tag is not proof that its assets install or work. Historical release and CI records are not a substitute for a fresh audit. Claims in this archive distinguish repository metadata from creator-reported experience and should be checked against source, working artifacts, tests, release records, and documented limitations.
 
 No contributor is promised payment, token allocations, profit, or ownership. No token or financial participation is implied by this technical transition.
+
+
+---
+
+## Final account closeout and thanks
+
+This archive contribution is the final public closeout from the PepeClaus account. The PepeClaus identity served as a secondary holiday-alt / holiday-gauntlet campaign identity. That chapter is now closed; the creator's primary identity and home for ongoing public work is **[HuffmanMainNode](https://github.com/HuffmanMainNode)**.
+
+Thank you to everyone who inspected the repositories, tested releases, opened issues, offered feedback, contributed code or documentation, shared the work, or simply followed the experiment. The work did not reach every item in its original 13-entry roadmap, and this notice does not pretend otherwise. The repositories and records remain available so that the work can be inspected honestly, including its incomplete parts and limitations.
+
+The eight public PepeClaus source repositories have now received repository-specific historical closeout documentation through merged pull requests. They remain at their original URLs as public historical source repositories; those documentation changes did not transfer ownership, rewrite Git history, archive the repositories, or create URL redirects. The separate private Construction Room closeout is recorded in that repository and in the primary account's continuity register.
+
+For current work and the next chapter, use these destinations:
+
+- **Creator and portfolio:** [HuffmanMainNode](https://github.com/HuffmanMainNode)
+- **Primary initiative:** [HuffmanMainNode-Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative)
+- **Current independent movement:** [GateSmashers](https://github.com/HuffmanMainNode/GateSmashers)
+- **Historical record:** [GATECRASHERS-ORIGIN](https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN)
+
+GateSmashers is an independent movement, not a blanket code successor to the PepeClaus repositories. Check the current project's own documentation for its purpose and scope.
+
+This is a historical closeout, not a token promotion, investment solicitation, promise of rewards, or claim that every contributor agreed with or endorsed the project. Thank you for being part of the experiment.

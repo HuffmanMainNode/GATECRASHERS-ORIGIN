@@ -18,3 +18,8 @@ Current destinations:
 - Current movement: https://github.com/HuffmanMainNode/GateSmashers
 
 This guidance is operational context, not a substitute for inspecting the actual source and repository-specific closeout state.
+
+
+## Final archive state
+
+The eight public PepeClaus source repositories have received repository-specific closeout documentation through merged PRs. Their original repositories remain public at their original URLs; no ownership transfer, Git-history rewrite, archive operation, or transport redirect is implied. The private PepeClaus Construction Room has a separate direct closeout record. Treat this archive as historical and route ongoing work to HuffmanMainNode and its current project documentation.
