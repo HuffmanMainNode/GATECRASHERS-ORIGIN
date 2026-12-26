@@ -1,39 +1,50 @@
 # GATECRASHERS // ORIGIN
 
-**The public record of the PepeClaus experiment, the community reset, and the move to HuffmanMainNode.**
+**Historical record of the PepeClaus experiment and its transition to the creator's primary identity, HuffmanMainNode.**
 
 > If it's gatekept, build the open alternative.
 
-PepeClaus began as a PumpFun token experiment. It grew into a broader attempt to build open-source technical projects, publish releases, and attract a real contributor community. The effort produced repositories and releases, but promotion and market attention did not become the sustained engineering participation the project needed.
+## Transition notice
 
-The creator later exited the PepeClaus coin position and chose to carry the technical ambition forward independently under **HuffmanMainNode**, with **Gatecrashers** as the initiative identity.
+**PepeClaus is a retired secondary account identity and historical project label.** It began as a secondary holiday-alt / holiday-gauntlet campaign used to test a community-led PumpFun and open-source initiative. The creator is consolidating ongoing public work under the primary account **[HuffmanMainNode](https://github.com/HuffmanMainNode)**.
 
-This repository records what happened, what was attempted, what can be verified, and what comes next. It is a historical account—not an endorsement of the former token, a claim over community spaces, or an investment offer.
+This is an account and project-identity transition, not a claim that every planned project was completed, transferred, or replaced. The original PepeClaus roadmap contained 13 entries (the umbrella repository plus 12 technical release targets). **The roadmap was not fully published as planned.** Existing repositories remain historical source material unless a repository-specific notice says otherwise. Do not assume that a project has an active successor merely because a similarly themed repository exists elsewhere.
 
-## Start with the complete chronology
+- Primary creator account: https://github.com/HuffmanMainNode
+- Primary initiative record: https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative
+- Current independent movement: https://github.com/HuffmanMainNode/GateSmashers
+- Historical origin archive: https://github.com/HuffmanMainNode/GATECRASHERS-ORIGIN
 
-- [Complete project chronology](TIMELINE.md) — earlier MainNode foundations, exact GitHub creation/release timestamps, the December build sprint, 13-entry roadmap, community reset, cold-storage migration, and Gatecrashers transition.
+**Naming clarification:** Gatecrashers is retained here only as a historical label used in earlier archive material. The current movement name is **GateSmashers**. The two names should not be treated as interchangeable current branding.
+
+## What happened
+
+PepeClaus began as a PumpFun token experiment and expanded into an attempt to publish open-source work across intelligence, distributed systems, model research, security, and OSINT. The work produced repositories and some releases, but the original 13-entry roadmap was not completed as planned. The creator subsequently chose to stop using PepeClaus as the active public identity and continue under HuffmanMainNode.
+
+This repository records the history, what was attempted, what can be verified, and what remains incomplete. It is not an endorsement of the former token, an investment offer, or a claim of ownership over community-run spaces.
+
+## Start with the record
+
+- [Complete project chronology](TIMELINE.md)
 - [The PepeClaus experiment](THE-PEPECLAUS-EXPERIMENT.md)
 - [What we built](WHAT-WE-BUILT.md)
 - [What went wrong](WHAT-WENT-WRONG.md)
 - [Community reset](THE-COMMUNITY-RESET.md)
 - [Move to MainNode](THE-MOVE-TO-MAINNODE.md)
-- [Gatecrashers principles](THE-GATECRASHERS-MANIFESTO.md)
-- [Volunteer call](VOLUNTEER-CALL.md)
-- [Tokenization research boundaries](TOKENIZATION-AND-COMMUNITY-VALUE.md)
+- [Historical Gatecrashers principles](THE-GATECRASHERS-MANIFESTO.md)
 - [Lessons learned](LESSONS-LEARNED.md)
 - [Project archive](PROJECT-ARCHIVE.md)
 - [Evidence index](evidence/repository-index.md)
 - [Historical release inventory](evidence/release-history.md)
 
-## Proof, Not Promises
+## Source repositories and continuity
 
-A repository is not a finished product merely because it exists. A release tag does not prove its assets install or work. A busy chat does not prove a healthy community. Claims should be backed by source, working artifacts, tests, release records, and transparent governance.
+The original PepeClaus public repositories remain under the PepeClaus69 account as cold storage/reference until their individual closeout notices and transition pull requests are completed. This archive does not transfer their ownership, replace their Git history, or claim that all source code has been migrated. The private Construction Room is a file-level continuity archive, not a complete Git-history mirror.
 
-## Accuracy and scope
+Before using any old repository, read its repository-level transition notice and inspect its current release, issue, and maintenance state. Do not begin new production work against a retired repository based only on an old README or release badge.
 
-This is a first-person project history assembled from project records and the creator's recollection. It distinguishes reported experience from independently verified facts. Repository creation and release timestamps in the chronology come from GitHub metadata; owner-reported community experience is attributed as such. Historical release and CI records are not a substitute for a fresh audit.
+## Evidence standard
 
-The original PepeClaus repositories remain under their original owner as cold storage/reference. This transition does not transfer their ownership or claim control of community spaces. The private Construction Room is a file-level continuity archive, not a complete Git-history mirror.
+A repository existing is not proof of a finished product. A release tag is not proof that its assets install or work. Historical release and CI records are not a substitute for a fresh audit. Claims in this archive distinguish repository metadata from creator-reported experience and should be checked against source, working artifacts, tests, release records, and documented limitations.
 
-Gatecrashers is an open engineering initiative. It favors original, lawful implementations, inspectable source, documented interfaces, reproducible builds, tests, and open contribution paths. No contributor is promised payment, token allocations, profit, or ownership.
+No contributor is promised payment, token allocations, profit, or ownership. No token or financial participation is implied by this technical transition.
