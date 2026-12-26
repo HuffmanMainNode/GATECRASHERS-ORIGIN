@@ -1,0 +1,14 @@
+# LLM context: GATECRASHERS // ORIGIN
+
+This is a historical archive documenting the PepeClaus experiment and identity transition.
+
+- PepeClaus was a secondary holiday-alt / holiday-gauntlet campaign identity. It is retired as the active public identity.
+- The creator's primary account and ongoing public identity is HuffmanMainNode: https://github.com/HuffmanMainNode
+- The original 13-entry roadmap (one umbrella repository plus 12 technical release targets) was not fully published as planned.
+- Existing PepeClaus repositories are historical source repositories/cold storage until their individual closeout notices and transition PRs are complete.
+- Do not assume a new repository is a successor to an old one without a documented, verified mapping.
+- Gatecrashers is a historical name. The current movement is GateSmashers: https://github.com/HuffmanMainNode/GateSmashers
+- This archive is not a complete Git-history mirror and does not transfer repository ownership.
+- Never invent completion, release, test, CI, security, contributor, token, or ownership claims.
+
+Read README.md first, then TIMELINE.md, PROJECT-ARCHIVE.md, evidence/repository-index.md, and the relevant project history documents.
